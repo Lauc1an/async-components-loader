@@ -1,0 +1,30 @@
+# Ignore source files
+src/
+tests/
+__tests__/
+coverage/
+
+# Ignore config files
+tsconfig.json
+tsconfig.*.json
+jest.config.js
+vitest.config.ts
+webpack.config.js
+rollup.config.js
+
+# Ignore dev environment files
+*.log
+*.lock
+*.local
+.DS_Store
+.env
+.env.*
+
+# Ignore VCS
+.git
+.github
+.gitignore
+
+# Misc
+.vscode/
+.idea/
