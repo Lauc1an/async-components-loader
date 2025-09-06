@@ -2,13 +2,39 @@
   "name": "async-components-loader",
   "version": "1.0.0",
   "description": "Dynamically load JavaScript modules from the DOM using data-component attributes.",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc",
     "prepare": "npm run build",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No test specified\" && exit 0"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lauc1an/async-components-loader.git"
+  },
+  "keywords": [
+    "async",
+    "components",
+    "loader",
+    "dynamic-import",
+    "dom",
+    "vanilla-js",
+    "typescript"
+  ],
+  "author": "Alexander Pomareda (https://github.com/Lauc1an)",
   "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Lauc1an/async-components-loader/issues"
+  },
+  "homepage": "https://github.com/Lauc1an/async-components-loader#readme",
   "devDependencies": {
     "typescript": "^5.9.2"
   }
